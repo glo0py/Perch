@@ -1,0 +1,9 @@
+# Copy only the settings below into your existing root local.properties.
+# Keep the sdk.dir line Android Studio already created.
+# local.properties is ignored by Git; this template contains no real keys.
+GOOGLE_MAPS_API_KEY=
+SUPABASE_URL=https://your-project-ref.supabase.co
+SUPABASE_PUBLISHABLE_KEY=sb_publishable_REPLACE_ME
+
+# Never place OPENAI_API_KEY, sb_secret_, or service_role keys in Android config.
+# Those belong only in Supabase Edge Function Secrets.
